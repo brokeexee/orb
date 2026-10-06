@@ -17,3 +17,4 @@ as `numerator/denominator`. Money columns are decimal with at least two
 places. `gpu_periods` counts billed periods summed over all GPUs.
 
 These are outputs of a worked example, not observations of a running system.
+

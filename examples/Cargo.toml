@@ -31,3 +31,4 @@ path = "batch_auction.rs"
 [[bin]]
 name = "sampling_plan"
 path = "sampling_plan.rs"
+

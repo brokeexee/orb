@@ -18,3 +18,4 @@ The format is `key = value`, one per line, with `#` comments. Every key is
 required and may appear once; an unknown key is an error. `prep_minutes +
 shared_minutes` must equal `active_gpu_hours`, so that the work described is
 the work paid for. The parser is `crates/orb-sim/src/config.rs`.
+

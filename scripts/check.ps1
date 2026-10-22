@@ -20,3 +20,4 @@ $stored = ((Get-Content data/reference-cluster.csv) -join "`n")
 if ($fresh -ne $stored) { throw 'data/reference-cluster.csv is out of date; run scripts/regenerate-data' }
 
 Write-Host 'all checks passed'
+

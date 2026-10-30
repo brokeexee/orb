@@ -30,3 +30,4 @@ path = "properties.rs"
 [[test]]
 name = "settlement_walk"
 path = "settlement_walk.rs"
+

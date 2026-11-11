@@ -28,3 +28,4 @@ repos:
     hooks:
       - id: nbqa-black
       - id: nbqa-ruff
+

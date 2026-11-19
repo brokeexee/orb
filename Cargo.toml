@@ -40,3 +40,4 @@ orb-sim = { path = "crates/orb-sim" }
 [profile.release]
 overflow-checks = true
 lto = "thin"
+

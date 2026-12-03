@@ -16,3 +16,4 @@ test-upload:
 	rm -r dist build | true
 	python -m build --sdist --wheel
 	twine upload --repository testpypi dist/*
+

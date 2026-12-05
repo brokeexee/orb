@@ -1,0 +1,11 @@
+{
+  "scene_id": "terrain-023",
+  "cloud_cover": 37.3,
+  "bands": [
+    "B08",
+    "B11",
+    "B12"
+  ],
+  "tile": "T32XYZ",
+  "processed": true
+}

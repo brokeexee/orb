@@ -1,0 +1,32 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - name: Format
+        run: cargo fmt --all -- --check
+      - name: Lint
+        run: cargo clippy --workspace --all-targets -- -D warnings
+      - name: Test
+        run: cargo test --workspace
+      - name: Cross-check against the independent Python derivations
+        run: |
+          python3 analysis/crosscheck.py
+          python3 analysis/audit_check.py
+      - name: Data files are current
+        run: cargo run --quiet --package orb-cli -- export | diff - data/reference-cluster.csv
+      - name: Examples run
+        run: |
+          for bin in price_shock redemption_run batch_auction sampling_plan; do
+            cargo run --quiet --package orb-examples --bin "$bin" > /dev/null
+          done

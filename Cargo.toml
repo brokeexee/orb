@@ -1,0 +1,42 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/orb-core",
+    "crates/orb-basket",
+    "crates/orb-reserve",
+    "crates/orb-ledger",
+    "crates/orb-settlement",
+    "crates/orb-meter",
+    "crates/orb-oracle",
+    "crates/orb-audit",
+    "crates/orb-stress",
+    "crates/orb-sim",
+    "crates/orb-cli",
+    "tests",
+    "benches",
+    "examples",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+description = "Orb reference model: exact arithmetic for a resource-backed unit of account"
+license = "MIT"
+publish = false
+
+[workspace.dependencies]
+orb-core = { path = "crates/orb-core" }
+orb-basket = { path = "crates/orb-basket" }
+orb-reserve = { path = "crates/orb-reserve" }
+orb-ledger = { path = "crates/orb-ledger" }
+orb-settlement = { path = "crates/orb-settlement" }
+orb-meter = { path = "crates/orb-meter" }
+orb-oracle = { path = "crates/orb-oracle" }
+orb-audit = { path = "crates/orb-audit" }
+orb-stress = { path = "crates/orb-stress" }
+orb-sim = { path = "crates/orb-sim" }
+
+[profile.release]
+overflow-checks = true
+lto = "thin"

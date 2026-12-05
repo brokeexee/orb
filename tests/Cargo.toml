@@ -1,0 +1,32 @@
+[package]
+name = "orb-integration"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+orb-core = { workspace = true }
+orb-basket = { workspace = true }
+orb-reserve = { workspace = true }
+orb-ledger = { workspace = true }
+orb-settlement = { workspace = true }
+orb-meter = { workspace = true }
+orb-oracle = { workspace = true }
+orb-audit = { workspace = true }
+orb-stress = { workspace = true }
+orb-sim = { workspace = true }
+
+[lib]
+name = "orb_test_support"
+path = "support/lib.rs"
+
+[[test]]
+name = "properties"
+path = "properties.rs"
+
+[[test]]
+name = "settlement_walk"
+path = "settlement_walk.rs"

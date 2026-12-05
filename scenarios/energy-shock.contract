@@ -1,0 +1,18 @@
+# The reference job with electricity at three times the price.
+#
+# Energy is a small part of this job, so even a tripled tariff moves the
+# result by about a unit. It still changes which group sizes cover their cost.
+#
+
+price                = 18.00
+review_fee           = 3.00
+rate_per_gpu_hour    = 1.60
+active_gpu_hours     = 6
+watts_per_gpu        = 450
+tariff_per_kwh       = 0.60
+prep_minutes         = 30
+shared_minutes       = 330
+period_minutes       = 30
+start                = 09:00
+review_after_minutes = 120
+late_input_minutes   = 20

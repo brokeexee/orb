@@ -1,0 +1,11 @@
+{
+  "scene_id": "overlay-015",
+  "cloud_cover": 79.0,
+  "bands": [
+    "B01",
+    "B02",
+    "B03"
+  ],
+  "tile": "T16XYZ",
+  "processed": true
+}

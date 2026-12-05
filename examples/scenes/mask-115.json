@@ -1,0 +1,11 @@
+{
+  "scene_id": "mask-115",
+  "cloud_cover": 10.0,
+  "bands": [
+    "B01",
+    "B02",
+    "B03"
+  ],
+  "tile": "T15XYZ",
+  "processed": true
+}

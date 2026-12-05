@@ -1,0 +1,18 @@
+# The reference job billed by the started hour.
+#
+# Same work and prices; only the billing period changes. Coarser periods
+# make every extra GPU more expensive to hold.
+#
+
+price                = 18.00
+review_fee           = 3.00
+rate_per_gpu_hour    = 1.60
+active_gpu_hours     = 6
+watts_per_gpu        = 450
+tariff_per_kwh       = 0.20
+prep_minutes         = 30
+shared_minutes       = 330
+period_minutes       = 60
+start                = 09:00
+review_after_minutes = 120
+late_input_minutes   = 20

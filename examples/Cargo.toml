@@ -1,0 +1,33 @@
+[package]
+name = "orb-examples"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+orb-core = { workspace = true }
+orb-basket = { workspace = true }
+orb-reserve = { workspace = true }
+orb-settlement = { workspace = true }
+orb-oracle = { workspace = true }
+orb-audit = { workspace = true }
+orb-stress = { workspace = true }
+
+[[bin]]
+name = "price_shock"
+path = "price_shock.rs"
+
+[[bin]]
+name = "redemption_run"
+path = "redemption_run.rs"
+
+[[bin]]
+name = "batch_auction"
+path = "batch_auction.rs"
+
+[[bin]]
+name = "sampling_plan"
+path = "sampling_plan.rs"

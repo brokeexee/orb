@@ -1,0 +1,18 @@
+[package]
+name = "orb-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+orb-core = { workspace = true }
+orb-basket = { workspace = true }
+orb-sim = { workspace = true }
+orb-meter = { workspace = true }
+
+[[bin]]
+name = "orb"
+path = "src/main.rs"

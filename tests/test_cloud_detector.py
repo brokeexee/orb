@@ -4,7 +4,7 @@ import numpy as np
 import pytest
 from numpy.testing import assert_allclose, assert_array_equal
 
-from s2cloudless import S2PixelCloudDetector
+from orb import S2PixelCloudDetector
 
 DATA = np.load(os.path.join(os.path.dirname(__file__), "TestInputs", "input_arrays.npz"))
 

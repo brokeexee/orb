@@ -5,14 +5,14 @@ import pytest
 from lightgbm import Booster
 from numpy.testing import assert_allclose, assert_array_equal
 
-import s2cloudless
-from s2cloudless import PixelClassifier
-from s2cloudless.cloud_detector import MODEL_FILENAME
+import orb
+from orb import PixelClassifier
+from orb.cloud_detector import MODEL_FILENAME
 
 
 @pytest.fixture(name="booster")
 def booster_fixture() -> Booster:
-    package_path = os.path.dirname(s2cloudless.__file__)
+    package_path = os.path.dirname(orb.__file__)
     model_path = os.path.join(package_path, "models", MODEL_FILENAME)
     return Booster(model_file=model_path)
 

@@ -3,13 +3,13 @@ requires = ['hatchling']
 build-backend = 'hatchling.build'
 
 [tool.hatch.version]
-path = 's2cloudless/__init__.py'
+path = 'orb/__init__.py'
 
 [tool.hatch.build.targets.sdist]
-include = ['/README.md', '/LICENSE.md', '/s2cloudless']
+include = ['/README.md', '/LICENSE.md', '/orb']
 
 [project]
-name = "s2cloudless"
+name = "orb"
 dynamic = ["version"]
 description = "Sentinel Hub's cloud detector for Sentinel-2 imagery"
 readme = "README.md"
@@ -126,7 +126,7 @@ section-order = [
     "first-party",
     "local-folder",
 ]
-known-first-party = ["s2cloudless"]
+known-first-party = ["orb"]
 sections = { our-packages = ["sentinelhub"] }
 
 [tool.nbqa.addopts]
@@ -160,7 +160,7 @@ max-attributes = 20
 markers = ["sh_integration: marks integration tests with Sentinel Hub service"]
 
 [tool.coverage.run]
-source = ["s2cloudless"]
+source = ["orb"]
 
 [tool.coverage.report]
 omit = ["models/*"]

@@ -54,10 +54,10 @@ jobs:
         run: pip install -e .[DEV]
 
       - name: Run pylint
-        run: pylint s2cloudless
+        run: pylint orb
 
       - name: Run mypy
-        run: mypy s2cloudless
+        run: mypy orb
 
   test-on-github:
     runs-on: ubuntu-latest

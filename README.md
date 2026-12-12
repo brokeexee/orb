@@ -270,3 +270,4 @@ Several questions remain before a public system could support that chain of purc
 | What makes a payment final? | Specify consensus, fault assumptions, recovery and fee rules. Measure the time from authorization to spendable funds under load. |
 
 The longer-term objective is to let people, firms and autonomous systems trade labor, energy, computation and finished work in a common unit. A practical first comparison would give two agents identical orders and budgets. One would pay through separate provider credits, the other through a shared balance in ∅. The measures that matter are cost per accepted report, peak funds committed, time to payment and unresolved claims.
+
